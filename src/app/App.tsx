@@ -56,11 +56,12 @@ export default function App() {
             transition={{ duration: 0.8 }}
             className="relative rounded-3xl overflow-hidden shadow-lg"
           >
-            <img
-              src={heroImage}
-              alt="Friends traveling together"
-              className="w-full h-[500px] object-cover"
-            />
+             <ImageWithFallback
+               src={heroImage}
+               alt="Friends traveling together"
+               className="w-full h-[500px] object-cover"
+               loading="eager"
+             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent flex items-center justify-center">
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
@@ -154,11 +155,12 @@ export default function App() {
             {/* Image Placeholder */}
             <div className="mb-6 bg-gradient-to-br from-blue-100 to-blue-50 rounded-xl overflow-hidden">
               <div className="aspect-video flex items-center justify-center">
-                <ImageWithFallback
-                  src={solutionImage}
-                  alt="Tripsy platform interface"
-                  className="w-full h-full object-cover"
-                />
+                 <ImageWithFallback
+                   src={solutionImage}
+                   alt="Tripsy platform interface"
+                   className="w-full h-full object-cover"
+                   loading="eager"
+                 />
               </div>
             </div>
 
@@ -632,11 +634,12 @@ export default function App() {
             >
               <h3 className="mb-6 font-bold" style={{ color: '#2171B5' }}>Wireframes</h3>
               <div className="bg-gray-100 rounded-xl overflow-hidden">
-                <img
-                  src={wireframesImage}
-                  alt="Low-Fidelity Wireframes"
-                  className="w-full h-full object-cover"
-                />
+                 <ImageWithFallback
+                   src={wireframesImage}
+                   alt="Low-Fidelity Wireframes"
+                   className="w-full h-full object-cover"
+                   loading="lazy"
+                 />
               </div>
             </motion.div>
           </div>

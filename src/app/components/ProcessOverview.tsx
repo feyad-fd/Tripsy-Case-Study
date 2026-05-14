@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { ImageWithFallback } from './figma/ImageWithFallback';
 import researchImage from '../../assets/research.png';
 import ideateImage from '../../assets/ideate.png';
 import prototypeImage from '../../assets/prototype.png';
@@ -75,14 +76,15 @@ export function ProcessOverview() {
               <span className="text-white text-xl font-bold">{stage.number}</span>
             </div>
 
-            {/* Image */}
-            <div className="mb-4 rounded-2xl overflow-hidden">
-              <img 
-                src={stage.image} 
-                alt={stage.name}
-                className="w-full h-[160px] object-cover"
-              />
-            </div>
+             {/* Image */}
+             <div className="mb-4 rounded-2xl overflow-hidden">
+               <ImageWithFallback
+                 src={stage.image} 
+                 alt={stage.name}
+                 className="w-full h-[160px] object-cover"
+                 loading="lazy"
+               />
+             </div>
 
             {/* Title */}
             <h4 className="mb-0 font-bold text-center">{stage.name}</h4>
