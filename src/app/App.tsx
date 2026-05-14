@@ -304,7 +304,7 @@ export default function App() {
                     </div>
                     <div>
                       <h4 className="text-xl font-bold">Google Form Survey</h4>
-                      <p className="text-gray-600">52 respondents providing quantitative signals</p>
+                      <p className="text-gray-600">20 respondents providing quantitative signals</p>
                     </div>
                   </div>
 
